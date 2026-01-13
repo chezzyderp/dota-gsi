@@ -57,7 +57,7 @@ Also, don't forget to add the "-gamestateintegration" flag to the Dota2 launch o
 
 ### Code example
 ```ts
-import { DotaGSI } from 'dota-gsi'
+import { DotaGSI } from '@chezzyderp/dota-gsi'
 
 const gsi = new DotaGSI({
   port: 3000, // Server port for receiving GSI
