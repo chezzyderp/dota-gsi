@@ -1,3 +1,5 @@
+
+
 # DotaGSI
 
 Node.js/TypeScript library for working with **Dota2 Game State Integration (GSI)**.  
@@ -86,7 +88,7 @@ interface GSIEvent {
     game_time: number
     clock_time: number
     daytime: boolean
-    win_team: 'radiant' | 'dire' | 'none'
+    win_team: string
   }
   player: {
     steamid: string
